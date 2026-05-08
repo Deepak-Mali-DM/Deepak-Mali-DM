@@ -12,8 +12,8 @@
 
 
 
+![](https://komarev.com/ghpvc/?username=your-github-Deepak-Mali-DM)
 
-[![](https://komarev.com/ghpvc/?username=Deepak-Mali-DM&icon=0&color=0)](https://visitcount.itsvg.in)
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=Deepak-Mali-DM&theme=default&hide_border=false&include_all_commits=true&count_private=false)<br/>
